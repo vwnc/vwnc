@@ -1,1 +1,1 @@
-<img src="mamoru-oshii-angels-egg.gif" width="100%">
+<img src="tokyo.gif" width="100%">
